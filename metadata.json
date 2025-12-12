@@ -1,0 +1,9 @@
+{
+  "version": { "license": "MPL-2.0" },
+  "requires_payment": false,
+  "categories": { "firefox": ["appearance"] },
+  "homepage": {
+    "en-US": "https://github.com/kerunix/no-youtube-ai",
+    "fr": "https://github.com/kerunix/no-youtube-ai"
+  }
+}
